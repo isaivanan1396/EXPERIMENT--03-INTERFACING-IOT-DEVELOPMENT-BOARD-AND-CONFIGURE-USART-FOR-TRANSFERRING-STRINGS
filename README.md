@@ -6,7 +6,7 @@
 
 **ROLL NO:** 212225043003
 
-**DEPARTMENT:**
+**DEPARTMENT:**B.E/CSE
 
 ## Aim:
 
